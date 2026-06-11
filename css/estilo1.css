@@ -1,0 +1,78 @@
+*{
+    box-sizing: border-box;
+
+}
+body{
+    background-color:#f4f4f4;
+    padding:20px;
+}
+.padre{
+    background-color:rgb(168,255,187);
+    width:90%;
+    height:700px;
+    margin:auto;
+    display:grid;
+    grid-template-rows:1fr 4fr 1fr;
+    grid-template-areas:
+    "hijo1"
+    "hijo2"
+    "hijo3";
+}
+.hijo1{
+    grid-area:hijo1;
+    background-color:rgb(27,68,19);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:30px;
+    font-weight:bold;
+}
+.hijo2{
+    grid-area:hijo2;
+    background-color:rgb(104,204,104);
+    padding:15px;
+    display:grid;
+    grid-template-columns:180px 1fr 220px;
+    gap:15px;
+}
+.nieto1{
+    background-color:white;
+    padding:15px;
+}
+.nieto1 h3{
+    text-align:center;
+    color:rgb(27,68,19);
+}
+.nieto2{
+    background-color:rgb(228,228,228);
+    padding:20px;
+    text-align:center;
+}
+.nieto2 img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border:4px solid rgb(104,204,104);
+}
+.nieto3{
+    background-color:rgb(36,92,25);
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+.nieto3 img{
+    width:120px;
+    height:120px;
+    margin-top:15px;
+}
+.hijo3{
+    grid-area:hijo3;
+    background-color:rgb(23,75,34);
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:18px;
+    font-weight:bold;
+}
